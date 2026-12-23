@@ -10,6 +10,8 @@ This repository hosts all data and code used to perform analyses in the `Biogeos
 
 ## Citation
 
+Webb, H., & Muscarella, M. (2026). APEX permafrost thaw methane cycling code & data [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25547834
+
 ---
 
 ## Licensing information
